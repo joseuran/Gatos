@@ -1,0 +1,7 @@
+*.lock
+/Gatos/.gradle/9.1.0/checksums
+/Gatos/.gradle
+/Gatos/.idea
+/Gatos/app/build
+Gatos/build/reports/problems/problems-report.html
+Gatos/local.properties
